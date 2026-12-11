@@ -3,17 +3,16 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
-{
-    void Start()
     {
-        int whatCat = 50;
-        MyCat("No, is cat", whatCat);
-    }
+        void Start()
+            {
+                int someNumber = 40;
+                PlussNumbers(30, someNumber);
+            }
 
-    public int MyCat(string cat, int dog)
-    {
-        Debug.LogFormat("Your pet - cat, but {0}, {1}", dog, cat);
-        return dog + 5;
-
+        public int PlussNumbers(int first_num, int second_num)
+            {
+                Debug.LogFormat("First number is {0}, + second number -", first_num, second_num);
+                return someNumber - 40;
+            }    
     }
-}
