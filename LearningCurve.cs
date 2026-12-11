@@ -13,6 +13,6 @@ public class LearningCurve : MonoBehaviour
         public int PlussNumbers(int first_num, int second_num)
             {
                 Debug.LogFormat("First number is {0}, + second number - {1}", first_num, second_num);
-                return someNumber - 40;
+                return second_num - 40;
             }    
     }
