@@ -4,29 +4,28 @@ using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
 {
-    bool cameraControl = true;
-    bool speedCurrent = false;
-    string swordName = "MySword";
-    public void OpenTreasure()
+    private int MyWeapon = 70;
+    private string MySword = "Darling";
+    private bool MyShield = false;
+    public void OpenGate()
     {
-        if(cameraControl && swordName == "MySword")
+        switch(MyWeapon)
         {
-            if(!speedCurrent)
-            {
-                Debug.Log("cameraControl is true and swordName is MySword, speedCurrent is false");
-            }
-            else
-            {
-                Debug.Log("cameraControl is true and swordName is MySword, but speedCurrent is true");
-            }
-        }
-        else
-        {
-            Debug.Log("Main condition failed. Program terminated");
+            case < 70:
+                    Debug.Log("Your level weapon < 70");
+                break;
+            case > 70:
+                Debug.Log("Your level weapon > 70");
+                break;
+            default:
+                Debug.Log("Your level weapon = 70");
+                break;
+
+                
         }
     }
     void Start()
     {
-        OpenTreasure();
+        OpenGate();
     }
 }
