@@ -3,21 +3,30 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class LearningCurve : MonoBehaviour
+{
+    bool cameraControl = true;
+    bool speedCurrent = false;
+    string swordName = "MySword";
+    public void OpenTreasure()
     {
-        void Start()
+        if(cameraControl && swordName == "MySword")
+        {
+            if(!speedCurrent)
             {
-            int someNumber = 40;
-            int characterLevel = PlussNumbers(30, someNumber);
-            PlussNumbers(30, someNumber);
-
-            Debug.Log(characterLevel);
-            Debug.Log(PlussNumbers(30, someNumber));
-            
+                Debug.Log("cameraControl is true and swordName is MySword, speedCurrent is false");
             }
-
-        public int PlussNumbers(int first_num, int second_num)
+            else
             {
-                //Debug.LogFormat("First number is {0}, + second number - {1}", first_num, second_num);
-                return second_num - 40;
-            }    
+                Debug.Log("cameraControl is true and swordName is MySword, but speedCurrent is true");
+            }
+        }
+        else
+        {
+            Debug.Log("Main condition failed. Program terminated");
+        }
     }
+    void Start()
+    {
+        OpenTreasure();
+    }
+}
